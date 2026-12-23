@@ -1,0 +1,9 @@
+.compiled/
+.gerbil
+curly-infix2prefix4gerbil
+sweet-infix2prefix4gerbil
+tests/.out/
+examples/output_files_directory/
+examples/benchmarks/.bench/
+*.exe
+*~

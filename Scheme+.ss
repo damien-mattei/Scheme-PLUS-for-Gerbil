@@ -37,7 +37,7 @@ prelude: :gerbil/core
 	$bracket-apply-vector$ $bracket-apply-string$ $bracket-apply-vector-natural$ $bracket-apply-vector-integer$
 	$bracket-apply-string-natural$ $bracket-apply-string-integer$ $bracket-apply-hash-table$ $bracket-apply-array$
 	$bracket-apply-overloaded$ <- -> <-vector-vector* <-string-string* ← → := |=:| :=> <v v> ⇜ ⇝ for continue break
-	for-basic for-next for-basic/break for-basic/break-cont for/break-cont for-each-in condx repeat <> ≠ fx≠ fl≠ ≤ ≥ ** %
+	for-each-in condx repeat <> ≠ fx≠ fl≠ ≤ ≥ ** %
 	<< >> & ∣ ^ · × ~ √ ∛ && ∣∣ int ! overload-procedure require-overload-procedure define-overload-operator
 	overload-operator define-overload-existing-operator define-overload-existing-operator-annot require-overload-operator
 	overload-unary-operator require-overload-unary-operator define-overloaded-operator overload-existing-operator
